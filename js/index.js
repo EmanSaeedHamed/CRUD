@@ -50,6 +50,7 @@ function addProduct() {
     localStorage.setItem("products",JSON.stringify(products));
     displayProduct(products);
     clearForm();
+    submiteFormBtn.disabled = true;
 }
 
 function displayProduct(list) {
