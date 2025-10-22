@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD</title>
+  <link rel="icon" type="image/x-icon" href="./images/crud.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/media.css">
+</head>
+<body>
+   <section class="pt-5">
+    <div class="container">
+      <header class="d-flex align-items-baseline justify-content-center column-gap-1 column-gap-sm-2  column-gap-lg-3 text-center">
+        <i class="fa-solid fa-boxes-stacked"></i>
+        <h1 class="mb-5">Product Management System</h1>
+      <i class="fa-solid fa-boxes-stacked"></i>
+      </header>
+    <form>
+        <div class="form-floating mb-3">
+  <input oninput="validateProduct(this)" type="text" class="form-control" id="nameInput" placeholder="name@example.com">
+  <div class="d-none alert alert-danger mt-1" role="alert">
+  Should start with capital letter and at least 3 characters!
+</div>
+  <label for="nameInput">Product Name</label>
+</div>
+<div class="form-floating mb-3">
+  <input oninput="validateProduct(this)" type="number" class="form-control" id="priceInput" placeholder="Password">
+  <div class="d-none alert alert-danger mt-1" role="alert">
+  Should contain at least 4 digits!
+</div>
+  <label for="priceInput">Product Price</label>
+</div>
+<div class="form-floating mb-3">
+  <input oninput="validateProduct(this)" type="text" class="form-control" id="categoryInput" placeholder="Password">
+  <div class="d-none alert alert-danger mt-1" role="alert">
+  Category must be one of the following: Mobile, Laptop, or TV!
+</div>
+  <label for="categoryInput">Product Category</label>
+</div>
+<div class="form-floating mb-3">
+  <textarea oninput="validateProduct(this)" class="form-control" placeholder="Leave a comment here" id="descInput"></textarea>
+  <div class="d-none alert alert-danger mt-1" role="alert">
+  Description must be 5–30 letters only!
+</div>
+  <label for="descInput">Product Description</label>
+</div>
+<div class="form-floating">
+  <input onchange="validateProduct(this)" type="file"  class="form-control" id="imageInput" placeholder="Password">
+  <div class="d-none alert alert-danger mt-1" role="alert">
+  Please select a valid image (JPG, JPEG, PNG, or GIF)!
+</div>
+  <label for="imageInput">Product Category</label>
+</div>
+<div class="d-flex justify-content-end column-gap-2">
+  <button id="submiteFormBtn" disabled type="button" class="btn btn-danger mt-4 d-block px-5" onclick="addProduct()">Submit</button>
+<button id="updateFormBtn" disabled type="button" class="btn btn-success mt-4 d-none px-5" onclick="updateTable()">Update</button>
+</div>
+    </form>
+   <div class="form-floating mt-5">
+  <input oninput="searchProduct(this.value)" type="search" class="form-control" id="searchInput" placeholder="Password">
+  <label for="searchInput">Search product name ...</label>
+</div>
+   <div class="table-responsive mb-5">
+     <table class="table mt-3 text-center">
+  <thead>
+    <tr>
+      <th scope="col">No.</th>
+      <th scope="col">Image</th>
+      <th scope="col">Name</th>
+      <th scope="col">Price</th>
+      <th scope="col">Category</th>
+      <th scope="col">Description</th>
+      <th scope="col">Actions</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody">
+  </tbody>
+</table>
+   </div>
+    </div>
+   </section>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js""></script>
+  <img src="./images/" alt="">
+</body>
+</html>
+

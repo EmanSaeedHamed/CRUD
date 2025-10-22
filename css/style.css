@@ -1,0 +1,34 @@
+:root{
+    --main-font: "Boldonse", system-ui;
+}
+
+body{
+   background-color: rgb(226, 224, 74);
+}
+h1{
+    font-family: var(--main-font);
+    font-size: 1rem;
+    color: rgb(25, 78, 48);
+}
+header i {
+    color: rgb(25, 78, 48);
+}
+.form-control:focus{
+    box-shadow: 0 0 0 .25rem rgba(255, 253, 149, 0.6);
+    border-color: rgba(255, 253, 149, 0.6);
+}
+table span,
+table i,
+table{
+    font-size: 1.125rem;
+}
+.table>:not(caption)>*>*{
+    color: rgb(25, 78, 48);;
+}
+table img {
+    width: 3.125rem;
+}
+.alert-danger{
+    background-color: #dc3545;
+    padding-block: .375rem;
+}
